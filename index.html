@@ -1,16 +1,31 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="apple-mobile-web-app-capable" content="yes">
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-        <meta name="viewport" content="user-scalable=no">
-        <link rel="icon" href="icon/icon.png" type="image/png">
-        <link rel="apple-touch-icon" href="icon/icon.png">
-        <link rel="stylesheet" type="text/css" href="css/game.css">
-        <title>A day in Vanshikas life</title>
-    </head>
-    <body style="background-color: black">
-        <script type="text/javascript" src="js/main.js"></script>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <link rel="icon" href="icon/icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon/icon.png">
+    <link rel="stylesheet" type="text/css" href="css/game.css">
+    <title>A day in Vanshika's life</title>
+</head>
+<body style="background-color:black">
+
+<div id="controls">
+    <button ontouchstart="press('left')" ontouchend="release('left')">←</button>
+    <button ontouchstart="press('up')" ontouchend="release('up')">↑</button>
+    <button ontouchstart="press('down')" ontouchend="release('down')">↓</button>
+    <button ontouchstart="press('right')" ontouchend="release('right')">→</button>
+
+    <button class="a" ontouchstart="press('ok')" ontouchend="release('ok')">A</button>
+    <button class="b" ontouchstart="press('cancel')" ontouchend="release('cancel')">B</button>
+</div>
+
+<script src="js/main.js"></script>
+<script src="controls.js"></script>
+
+</body>
 </html>
